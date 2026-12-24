@@ -29,8 +29,6 @@ A small browser-based Rock Paper Scissors game made with **TypeScript**, **Node.
    npm run dev
    ```
 
-6. Open the local URL shown in the terminal (usually `http://localhost:5173`).
-
 ## Create a production build
 
 ```bash
@@ -38,18 +36,3 @@ npm run build
 ```
 
 The optimized website files will be created in the `dist` folder.
-
-## Project structure
-
-```text
-rock-paper-scissors-project/
-├── index.html
-├── package.json
-├── tsconfig.json
-├── README.md
-└── src/
-    └── main.ts
-```
-
-## How it works
-PixiJS creates the game canvas and draws the interface. When the player clicks a choice, TypeScript selects a random computer choice and compares both choices using the game's rules. The score and round result are then updated on screen.
